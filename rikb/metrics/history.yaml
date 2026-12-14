@@ -1,0 +1,6 @@
+history:
+  - execution_id: INIT-31990480e92c
+    execution_mode: bootstrap
+    analysis_date: "2026-12-14T02:50:39+00:00"
+    commit: ee3d5346e45305edf2aa9b3bc00e5801ac1b35ed
+    coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
